@@ -208,15 +208,7 @@ See [contributing.md](contributing.md) for tool contracts, signal extraction, te
 - Do not interpret a missing response as proof of a vulnerability.
 - Follow the laws and organizational policies that apply to your environment.
 
-## Contributors
 
-MLNops preserves its Git history and recognizes everyone whose work remains in the codebase.
-
-<a href="https://github.com/Milindu-Weerawarna/MLNops/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=Milindu-Weerawarna/MLNops" alt="MLNops contributors">
-</a>
-
-[View the complete contributor graph](https://github.com/Milindu-Weerawarna/MLNops/graphs/contributors).
 
 ## License and lineage
 
