@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">MLNops</title>
+  <desc id="desc">MLNops cyber operations banner with a geometric M mark and the words Monitor, Link, Navigate.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.55" stop-color="#0b1730"/>
+      <stop offset="1" stop-color="#160d2b"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#20d9d2"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#20d9d2" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#20d9d2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#7dd3fc" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="28" fill="url(#grid)"/>
+  <circle cx="225" cy="160" r="150" fill="url(#glow)"/>
+  <path d="M28 1H1172Q1199 1 1199 28V292Q1199 319 1172 319H28Q1 319 1 292V28Q1 1 28 1Z" fill="none" stroke="url(#edge)" stroke-opacity="0.42" stroke-width="2"/>
+
+  <g transform="translate(78 54)">
+    <path d="M106 0 198 38v70c0 61-38 92-92 114C52 200 14 169 14 108V38Z" fill="#091426" stroke="url(#edge)" stroke-width="3"/>
+    <path d="M49 151V68l57 49 57-49v83" fill="none" stroke="url(#edge)" stroke-width="16" stroke-linecap="square" stroke-linejoin="miter" filter="url(#softGlow)"/>
+    <circle cx="106" cy="117" r="7" fill="#94f7c5"/>
+    <path d="M30 39 10 25M182 39l20-14M106 11V0" stroke="#20d9d2" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(345 79)">
+    <text x="0" y="92" fill="#f4f8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="108" font-weight="800" letter-spacing="5">MLN<tspan fill="url(#edge)">ops</tspan></text>
+    <rect x="3" y="119" width="668" height="2" fill="url(#edge)" opacity="0.65"/>
+    <text x="3" y="160" fill="#a8b6cc" font-family="JetBrains Mono,Consolas,monospace" font-size="19" font-weight="600" letter-spacing="5">MONITOR  •  LINK  •  NAVIGATE</text>
+    <text x="3" y="194" fill="#64748b" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">LOCAL-FIRST SECURITY RECONNAISSANCE / MCP</text>
+  </g>
+
+  <g fill="#20d9d2">
+    <circle cx="1100" cy="66" r="4" opacity="0.9"/>
+    <circle cx="1130" cy="66" r="4" opacity="0.45"/>
+    <circle cx="1160" cy="66" r="4" opacity="0.2"/>
+  </g>
+  <path d="M1034 254h126M1097 239v30" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="1"/>
+</svg>

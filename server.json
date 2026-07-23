@@ -1,0 +1,39 @@
+{
+    "$schema":  "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name":  "io.github.Milindu-Weerawarna/MLNops",
+    "description":  "MLNops is a local-first MCP server for authorized infrastructure reconnaissance and security posture analysis.",
+    "repository":  {
+                       "url":  "https://github.com/Milindu-Weerawarna/MLNops",
+                       "source":  "github"
+                   },
+    "version":  "0.1.0",
+    "tags":  [
+                 "cybersecurity",
+                 "reconnaissance",
+                 "whois",
+                 "dns",
+                 "nmap",
+                 "ssl",
+                 "cve",
+                 "security"
+             ],
+    "packages":  [
+                     {
+                         "registryType":  "pypi",
+                         "identifier":  "MLNops",
+                         "version":  "0.1.0",
+                         "transport":  {
+                                           "type":  "stdio"
+                                       },
+                         "environmentVariables":  [
+                                                      {
+                                                          "name":  "ABUSEIPDB_API_KEY",
+                                                          "description":  "Required for ip_reputation tool. Get free key at abuseipdb.com",
+                                                          "isRequired":  false,
+                                                          "isSecret":  true,
+                                                          "format":  "string"
+                                                      }
+                                                  ]
+                     }
+                 ]
+}
