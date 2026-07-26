@@ -8,6 +8,7 @@
   [![MCP](https://img.shields.io/badge/Protocol-MCP-8B5CF6?style=flat-square)](https://modelcontextprotocol.io/)
   [![License: MIT](https://img.shields.io/badge/License-MIT-94F7C5?style=flat-square)](LICENSE)
   [![CI](https://github.com/Milindu-Weerawarna/MLNops/actions/workflows/tests.yml/badge.svg)](https://github.com/Milindu-Weerawarna/MLNops/actions/workflows/tests.yml)
+  [![MLNops MCP server](https://glama.ai/mcp/servers/Milindu-Weerawarna/MLNops/badges/score.svg)](https://glama.ai/mcp/servers/Milindu-Weerawarna/MLNops)
 </div>
 
 ---
